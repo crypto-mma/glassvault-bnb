@@ -1,0 +1,66 @@
+# Submission contract for the BNB Chain Privacy Hackathon, Zama track.
+# "official" entries were read on the organizer's pages on 2026-12-23. "unverified" entries were not found there.
+hackathon: BNB Chain Privacy Hackathon
+track: Zama
+sources:
+  - https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon
+  - https://www.zama.org/post/zama-developer-program-mainnet-season-6-build-confidential-finance-on-bnb-chain
+  - https://www.bnbchain.org/en/blog/introducing-the-bnb-chain-privacy-hackathon-with-65-000-in-base-prizes
+project: GlassVault
+submissions_open: 2026-12-15T12:00:00Z
+submissions_close: 2027-01-15T23:59:00Z # 2027-01-16 08:59 KST
+winners_announced_by: 2027-01-22T23:59:00Z
+
+prize:
+  pool: 10000 cUSDT
+  places: [3500, 2500, 2000, 1000, 1000]
+  note: The organizer may adjust the split.
+  bonus_pool: >-
+    A further 10,000 cUSDT is reserved for people who submitted in an earlier Zama Developer Program season, win
+    any track with a project that integrates Zama, and use the same GitHub account as before.
+
+criteria: # official, no weights published
+  - Use case
+  - Confidentiality design
+  - Functionality
+  - User experience
+  - Mainnet readiness
+
+requirements:
+  - id: bsc_testnet_deployment
+    source: official
+    quote: A functioning BSC testnet deployment and a live web demo.
+    status: done
+    contract_address: '0xEEBd4619d185eB9B9C944Ccf45fa0FF5647A35d9'
+    deploy_tx: '0x3416b3211dd83bb9dcb1a568e5ccd557a628fbdc059f4114a98543d81b8ef47c' # Not a named form field. Kept as evidence of the deployment.
+  - id: live_url
+    source: official
+    quote: A functioning BSC testnet deployment and a live web demo.
+    status: todo
+    value: null
+  - id: github_repository
+    source: official
+    quote: Smart contract and frontend code, plus clear project documentation.
+    status: contract_frontend_and_docs_local_only
+    value: null
+  - id: demo_video
+    source: official
+    quote: A three-minute video pitching the project and an X thread or article introducing the project.
+    status: todo
+    max_seconds: 180
+    value: null
+  - id: x_post
+    source: official
+    quote: A three-minute video pitching the project and an X thread or article introducing the project.
+    status: todo
+    must_tag: ['@zama', '@BNBCHAIN']
+    must_include: ['#ZamaDeveloperProgram']
+    value: null
+  - id: one_track_limit
+    source: unverified
+    note: The brief says one track per project. The public pages only say to choose a partner track.
+    status: confirm_in_submission_form
+
+network:
+  chain_id: 97
+  payment_token: '0xbD875FBC6048461f703691793049Da082CeF9e78' # official cUSDCMock, 6 decimals

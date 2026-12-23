@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "measuredAt": "2026-12-23T00:41:27.176Z",
+  "durationSeconds": 13,
+  "bytecodeHash": "0xd23b0f754090e8ab5b53b71201825656042696da7d7bad7f3e807f24dbfa3c2c",
+  "versions": {
+    "@fhevm/solidity": "0.14.9",
+    "@openzeppelin/confidential-contracts": "0.5.3",
+    "@zama-fhe/sdk": "3.10.0"
+  },
+  "local": {
+    "method": "Zama's local stack: the real access-control and executor contracts, computing on clear values instead of ciphertext.",
+    "transactionGasCap": 16777216,
+    "maxEmployeesPerPayroll": 14,
+    "batches": [
+      {
+        "employees": 1,
+        "ok": true,
+        "first": {
+          "gas": 1166219,
+          "hcu": 586064,
+          "hcuDepth": 369000
+        },
+        "repeat": {
+          "gas": 1244624,
+          "hcu": 748032,
+          "hcuDepth": 369000
+        }
+      },
+      {
+        "employees": 2,
+        "ok": true,
+        "first": {
+          "gas": 2011367,
+          "hcu": 1172128,
+          "hcuDepth": 586000
+        },
+        "repeat": {
+          "gas": 2166156,
+          "hcu": 1496064,
+          "hcuDepth": 586000
+        }
+      },
+      {
+        "employees": 3,
+        "ok": true,
+        "first": {
+          "gas": 2859078,
+          "hcu": 1758192,
+          "hcuDepth": 803000
+        },
+        "repeat": {
+          "gas": 3090312,
+          "hcu": 2244096,
+          "hcuDepth": 803000
+        }
+      },
+      {
+        "employees": 4,
+        "ok": true,
+        "first": {
+          "gas": 3709485,
+          "hcu": 2344256,
+          "hcuDepth": 1020000
+        },
+        "repeat": {
+          "gas": 4017103,
+          "hcu": 2992128,
+          "hcuDepth": 1020000
+        }
+      },
+      {
+        "employees": 5,
+        "ok": true,
+        "first": {
+          "gas": 4562524,
+          "hcu": 2930320,
+          "hcuDepth": 1237000
+        },
+        "repeat": {
+          "gas": 4946539,
+          "hcu": 3740160,
+          "hcuDepth": 1237000
+        }
+      },
+      {
+        "employees": 6,
+        "ok": true,
+        "first": {
+          "gas": 5418132,
+          "hcu": 3516384,
+          "hcuDepth": 1454000
+        },
+        "repeat": {
+          "gas": 5878580,
+          "hcu": 4488192,
+          "hcuDepth": 1454000
+        }
+      },
+      {
+        "employees": 7,
+        "ok": true,
+        "first": {
+          "gas": 6276419,
+          "hcu": 4102448,
+          "hcuDepth": 1671000
+        },
+        "repeat": {
+          "gas": 6813313,
+          "hcu": 5236224,
+          "hcuDepth": 1671000
+        }
+      },
+      {
+        "employees": 8,
+        "ok": true,
+        "first": {
+          "gas": 7137298,
+          "hcu": 4688512,
+          "hcuDepth": 1888000
+        },
+        "repeat": {
+          "gas": 7750651,
+          "hcu": 5984256,
+          "hcuDepth": 1888000
+        }
+      },
+      {
+        "employees": 9,
+        "ok": true,
+        "first": {
+          "gas": 8000881,
+          "hcu": 5274576,
+          "hcuDepth": 2105000
+        },
+        "repeat": {
+          "gas": 8690584,
+          "hcu": 6732288,
+          "hcuDepth": 2105000
+        }
+      },
+      {
+        "employees": 10,
+        "ok": true,
+        "first": {
+          "gas": 8867077,
+          "hcu": 5860640,
+          "hcuDepth": 2322000
+        },
+        "repeat": {
+          "gas": 9633227,
+          "hcu": 7480320,
+          "hcuDepth": 2322000
+        }
+      },
+      {
+        "employees": 11,
+        "ok": true,
+        "first": {
+          "gas": 9735948,
+          "hcu": 6446704,
+          "hcuDepth": 2539000
+        },
+        "repeat": {
+          "gas": 10578438,
+          "hcu": 8228352,
+          "hcuDepth": 2539000
+        }
+      },
+      {
+        "employees": 12,
+        "ok": true,
+        "first": {
+          "gas": 10607379,
+          "hcu": 7032768,
+          "hcuDepth": 2756000
+        },
+        "repeat": {
+          "gas": 11526258,
+          "hcu": 8976384,
+          "hcuDepth": 2756000
+        }
+      },
+      {
+        "employees": 13,
+        "ok": true,
+        "first": {
+          "gas": 11481568,
+          "hcu": 7618832,
+          "hcuDepth": 2973000
+        },
+        "repeat": {
+          "gas": 12476932,
+          "hcu": 9724416,
+          "hcuDepth": 2973000
+        }
+      },
+      {
+        "employees": 14,
+        "ok": true,
+        "first": {
+          "gas": 12358347,
+          "hcu": 8204896,
+          "hcuDepth": 3190000
+        },
+        "repeat": {
+          "gas": 13430017,
+          "hcu": 10472448,
+          "hcuDepth": 3190000
+        }
+      },
+      {
+        "employees": 15,
+        "ok": false,
+        "failedRun": "repeat",
+        "reason": "Transaction gas limit is 17307961 and exceeds transaction gas cap of 16777216"
+      },
+      {
+        "employees": 16,
+        "ok": false,
+        "failedRun": "first",
+        "reason": "Transaction gas limit is 16993700 and exceeds transaction gas cap of 16777216"
+      }
+    ],
+    "reverseVerification": [
+      {
+        "id": "outsider-reads-everything",
+        "attack": "An outsider asks to decrypt the payslip, running total, balance and proof",
+        "expected": "4 of 4 refused",
+        "observed": "4 of 4 refused",
+        "held": true
+      },
+      {
+        "id": "inflated-claim",
+        "attack": "An employee claims 8,000 after earning 5,200",
+        "expected": "false",
+        "observed": "false",
+        "held": true
+      },
+      {
+        "id": "one-unit-over",
+        "attack": "An employee claims 0.000001 more than the exact salary",
+        "expected": "exact salary true, one unit more false",
+        "observed": "exact salary true, one unit more false",
+        "held": true
+      },
+      {
+        "id": "unfunded-payroll",
+        "attack": "An employer holding only 100 runs a 9,000 payroll, then the employee claims 0.000001",
+        "expected": "false",
+        "observed": "false",
+        "held": true
+      },
+      {
+        "id": "other-employer",
+        "attack": "An employee paid 1,000 here and 50,000 elsewhere claims 1,001 from this employer",
+        "expected": "false",
+        "observed": "false",
+        "held": true
+      }
+    ],
+    "contractTests": {
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "bscTestnetSimulation": {
+    "method": "eth_simulateV1 on live BSC Testnet state with relayer-signed inputs. Nothing was broadcast.",
+    "chainId": 97,
+    "block": 150057698,
+    "gasPriceWei": "100000000",
+    "token": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+    "acl": "0x9Adac873Ae2f737AF011f0778305Cff0B220ac36",
+    "coprocessorEventsIn2000Blocks": 901,
+    "hcuLimits": {
+      "perTransaction": 20000000,
+      "depthPerTransaction": 5000000
+    },
+    "encryption": {
+      "milliseconds": 11730,
+      "inputProofBytes": 230
+    },
+    "kmsPublicDecryption": {
+      "handle": "0x415ead1597dfdab8d97e8d40064292ac428dfd4f9eff00000000000000610000",
+      "value": "false",
+      "signatureBytes": 489
+    },
+    "forgedInputRejectedWith": "ECDSAInvalidSignature",
+    "fullBatch": {
+      "employees": 14,
+      "gas": 7401036
+    },
+    "people": {
+      "employer": "0x8b9d3b815A6fcCAb44dE7Ba18211bC06315f4FA1",
+      "employee": "0xF13CB6CA66a7a32a98Df79eCCbCdc7891797C394",
+      "verifier": "0xFc128aca13A4300AEdd6354217b4dBf0e837e697",
+      "outsider": "0x49873dB68901ad0193F108E09eA680C632cf9365",
+      "vault": "0xbdC37B72e94124d634C2bb47d9B1223Bd30Ca8De"
+    },
+    "gas": {
+      "deploy": 1348493,
+      "mint": 52587,
+      "approve": 46904,
+      "wrap": 374973,
+      "setOperator": 51234,
+      "runPayroll": 749813,
+      "verifyIncomeAtLeast1": 283921,
+      "verifyIncomeAtLeast2": 266821
+    },
+    "payslip": {
+      "amountHandle": "0xdb7e9924daa10f4a65a080263262a3f248dfda1c03ff00000000000000610500",
+      "amountAccess": {
+        "employer": true,
+        "employee": true,
+        "verifier": false,
+        "outsider": false
+      },
+      "cumulativeHandle": "0xdb7e9924daa10f4a65a080263262a3f248dfda1c03ff00000000000000610500",
+      "cumulativeAccess": {
+        "employer": true,
+        "employee": true,
+        "verifier": false,
+        "outsider": false
+      }
+    },
+    "proofs": [
+      {
+        "threshold": "5000000000",
+        "resultHandle": "0x8d1984e1b5b870c109caf9a66f02c99a7a03868ec1ff00000000000000610000",
+        "resultAccess": {
+          "employer": false,
+          "employee": true,
+          "verifier": true,
+          "outsider": false
+        }
+      },
+      {
+        "threshold": "8000000000",
+        "resultHandle": "0x6f39a2a6dd9c7ce588c8c67899d2d782d13a083090ff00000000000000610000",
+        "resultAccess": {
+          "employer": false,
+          "employee": true,
+          "verifier": true,
+          "outsider": false
+        }
+      }
+    ],
+    "publicData": {
+      "bytesScanned": 5964,
+      "amountsFound": 0,
+      "thresholdsFound": 2
+    }
+  },
+  "bscTestnetRecheck": {
+    "vault": "0xEEBd4619d185eB9B9C944Ccf45fa0FF5647A35d9",
+    "runtimeBytesMatched": 5522,
+    "accessReadsMatched": 16,
+    "relayerRefusesOutsiderWith": "not_allowed_on_host_acl"
+  },
+  "bscTestnet": {
+    "method": "Real transactions, ciphertexts and EIP-712 user decryptions on BSC Testnet. Nothing is simulated.",
+    "measuredAt": "2026-12-23T00:38:23.268Z",
+    "chainId": 97,
+    "bytecodeHash": "0xd23b0f754090e8ab5b53b71201825656042696da7d7bad7f3e807f24dbfa3c2c",
+    "vault": "0xEEBd4619d185eB9B9C944Ccf45fa0FF5647A35d9",
+    "token": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+    "acl": "0x9Adac873Ae2f737AF011f0778305Cff0B220ac36",
+    "gasPriceWei": "100000000",
+    "people": {
+      "employer": "0x9a0d9D6b1299CA84Ae6F27F71672e23382526375",
+      "employee": "0xb8eb57F7D7909805Bf2e207f939Fcb6Cc770F499",
+      "verifier": "0xB8814C582561214B83Fb980D1265Ca19F9d282f1",
+      "outsider": "0x8cD17C281C9e2cD0818A2584Ed831d50D4399D93"
+    },
+    "transactions": {
+      "deploy": {
+        "hash": "0x3416b3211dd83bb9dcb1a568e5ccd557a628fbdc059f4114a98543d81b8ef47c",
+        "block": 150057128,
+        "gas": 1348493
+      },
+      "mint": {
+        "hash": "0xc41490cd1bd84ac9ce2b55e519549ca08a2673261573608086dd31d3a2e2d683",
+        "block": 150057138,
+        "gas": 52587
+      },
+      "approve": {
+        "hash": "0x002906aa58477a274a1c9409b401d30d49f73efad9aadcaca8810f728efbb3ac",
+        "block": 150057147,
+        "gas": 46904
+      },
+      "wrap": {
+        "hash": "0x3de7d56ea3c6010ea54b8deda2229f4594d6accbb883aad0b1f2736401f24f5e",
+        "block": 150057157,
+        "gas": 374973
+      },
+      "setOperator": {
+        "hash": "0x7d9d68ece36eb4419439515d4e6ee112fc590e2e3b6a2dcd43b197df48889f9e",
+        "block": 150057167,
+        "gas": 51234
+      },
+      "fundEmployee": {
+        "hash": "0xcb708dd9f0e38a3965ab55f435254e2318bbe7cdf933e274bce17be694d16834",
+        "block": 150057177,
+        "gas": 21000
+      },
+      "fundVerifier": {
+        "hash": "0x4b453cbe6aed740f09e4b69e2c39c06dfdd44491cc78824fa60a45962b56d64b",
+        "block": 150057186,
+        "gas": 21000
+      },
+      "runPayroll": {
+        "hash": "0x389eb52df84509ad3dbb067cc5a6ec68fa609c4e0f578ec62b6563c10800a748",
+        "block": 150057238,
+        "gas": 749841
+      },
+      "verifyIncomeAtLeast1": {
+        "hash": "0x1a230794ecc02607168034d601fdcce60a9949b45c6557fd3426e53a92b15e06",
+        "block": 150057257,
+        "gas": 283925
+      },
+      "verifyIncomeAtLeast2": {
+        "hash": "0x26e8544d5f5d68391489fe608d306b263328092285920e23cb0256b9e0991c0c",
+        "block": 150057276,
+        "gas": 266825
+      }
+    },
+    "encryption": {
+      "milliseconds": 19006,
+      "inputProofBytes": 230
+    },
+    "payslip": {
+      "amountHandle": "0x0bfb9469979e591853350b786a53a3b1780b639776ff00000000000000610500",
+      "amountAccess": {
+        "employer": true,
+        "employee": true,
+        "verifier": false,
+        "outsider": false
+      },
+      "cumulativeHandle": "0x0bfb9469979e591853350b786a53a3b1780b639776ff00000000000000610500",
+      "cumulativeAccess": {
+        "employer": true,
+        "employee": true,
+        "verifier": false,
+        "outsider": false
+      },
+      "employeeDecrypts": "5200000000",
+      "decryptMilliseconds": 3974,
+      "decryptAttempts": 1,
+      "verifierGets": {
+        "amount": "NotEntitledError",
+        "cumulative": "NotEntitledError",
+        "balance": "NotEntitledError"
+      },
+      "outsiderGets": {
+        "amount": "NotEntitledError",
+        "cumulative": "NotEntitledError",
+        "balance": "NotEntitledError"
+      }
+    },
+    "proofs": [
+      {
+        "threshold": "5000000000",
+        "resultHandle": "0x69283b375e93ab11a808a7a03e92da4184255fa08cff00000000000000610000",
+        "resultAccess": {
+          "employer": false,
+          "employee": true,
+          "verifier": true,
+          "outsider": false
+        },
+        "verifierDecrypts": true,
+        "decryptMilliseconds": 3250,
+        "decryptAttempts": 1,
+        "outsiderGets": "NotEntitledError"
+      },
+      {
+        "threshold": "8000000000",
+        "resultHandle": "0x8ba3538a36c556a083546290675e8391029150dd7dff00000000000000610000",
+        "resultAccess": {
+          "employer": false,
+          "employee": true,
+          "verifier": true,
+          "outsider": false
+        },
+        "verifierDecrypts": false,
+        "decryptMilliseconds": 2941,
+        "decryptAttempts": 1,
+        "outsiderGets": "NotEntitledError"
+      }
+    ],
+    "publicData": {
+      "bytesScanned": 5964,
+      "amountsFound": 0,
+      "thresholdsFound": 2
+    },
+    "employerBalanceWei": {
+      "before": "100000000000000000",
+      "after": "99674121800000000"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+/* Every color, font, radius and size in the app. Replace this file to restyle it. */
+:root {
+  /* Public side: what everyone sees on BscScan */
+  --public-canvas: #f1f3f5;
+  --public-surface: #ffffff;
+  --public-ink: #111827;
+  --public-ink-2: #4b5563;
+  --public-line: #dce1e7;
+
+  /* Authorized side: what a permission holder sees */
+  --xray-canvas: #11161d;
+  --xray-surface: #18202a;
+  --xray-line: #263140;
+  --xray-ink: #f8fafc;
+  --xray-ink-2: #94a3b8;
+
+  /* Verdicts. Used for the answer only, never as decoration */
+  --verified-text: #34d399;
+  --denied-text: #f87171;
+
+  --error-on-light: #b91c1c;
+  --control-line: #7b8794;
+  --rule: #c3cad3;
+
+  --font-ui: 'Space Grotesk', 'Space Grotesk At Least', system-ui, sans-serif;
+  --font-data: 'IBM Plex Mono', 'IBM Plex Mono At Least', ui-monospace, monospace;
+
+  --text-display: clamp(2.25rem, 1.35rem + 3vw, 3.75rem);
+  --text-verdict: clamp(3.25rem, 0.75rem + 5.6vw, 5.5rem);
+  --text-title: clamp(1.625rem, 1.3rem + 1.2vw, 2.25rem);
+  --text-lead: 1.25rem;
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+
+  --radius-stage: 20px;
+  --radius-card: 16px;
+  --radius-control: 12px;
+  --control: 48px;
+  --gutter: 40px;
+  --split: 50%;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --gutter: 36px;
+  }
+}
+
+@media (max-width: 819px) {
+  :root {
+    --gutter: 20px;
+    --text-verdict: clamp(2.5rem, 13.3vw, 5rem);
+  }
+}
