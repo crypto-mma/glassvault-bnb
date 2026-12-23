@@ -4,6 +4,8 @@
  * Replay: every number and transaction link must equal bench/results.json, and every role must see what the ACL allows.
  * Live: an employer pays, an employee decrypts and proves, a verifier reads one bit and an outsider is refused. This
  * runs against a local Hardhat node with Zama's clear-value stack, so it checks the app and not the encryption.
+ *
+ * With WEB_URL set, only the replay runs, against that published site.
  */
 import assert from 'node:assert/strict';
 import { type ChildProcess, spawn } from 'node:child_process';
@@ -357,6 +359,12 @@ async function checkLive(browser: Browser, url: string, rpc: string, accounts: r
 async function main() {
   await mkdir(path('docs/screenshots'), { recursive: true });
   const browser = await chromium.launch();
+  const published = process.env.WEB_URL;
+  if (published) {
+    await Promise.all([checkReplay(browser, published, 1440), checkReplay(browser, published, 390)]);
+    await browser.close();
+    return;
+  }
   const port = await freePort();
   const { node, client } = await startNode(port);
   try {

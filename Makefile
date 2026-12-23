@@ -1,4 +1,4 @@
-.PHONY: setup test lint hygiene bench live deploy-testnet web verify web-check dev
+.PHONY: setup test lint hygiene bench live deploy-testnet web verify web-check web-check-live dev
 
 LOCAL_RUN := npx hardhat run --no-compile
 
@@ -40,6 +40,11 @@ web-check: ## Drive both modes in Chromium at 1440 px and 390 px and save docs/s
 	npx hardhat build
 	npx playwright-core install chromium-headless-shell
 	ZAMA_SDK_TELEMETRY=off $(LOCAL_RUN) scripts/web-check.ts
+
+web-check-live: ## The same replay check against the published site
+	npx hardhat build
+	npx playwright-core install chromium-headless-shell
+	WEB_URL=https://glassvault-bnb.vercel.app/ $(LOCAL_RUN) scripts/web-check.ts
 
 dev: ## Web app with hot reload
 	npm run dev --workspace apps/web

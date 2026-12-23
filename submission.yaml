@@ -36,13 +36,13 @@ requirements:
   - id: live_url
     source: official
     quote: A functioning BSC testnet deployment and a live web demo.
-    status: todo
-    value: null
+    status: done
+    value: https://glassvault-bnb.vercel.app
   - id: github_repository
     source: official
     quote: Smart contract and frontend code, plus clear project documentation.
-    status: contract_frontend_and_docs_local_only
-    value: null
+    status: done
+    value: https://github.com/crypto-mma/glassvault-bnb
   - id: demo_video
     source: official
     quote: A three-minute video pitching the project and an X thread or article introducing the project.
