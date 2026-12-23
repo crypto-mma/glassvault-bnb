@@ -3,6 +3,7 @@
 **1-Bit Verifiable Income Proof backed by Real FHEVM Payroll, on BNB Smart Chain.**
 
 **Try it: [glassvault-bnb.vercel.app](https://glassvault-bnb.vercel.app)** (opens without a wallet) ·
+Demo video: [youtu.be/nFLPFMWj63I](https://youtu.be/nFLPFMWj63I) ·
 Code: [github.com/crypto-mma/glassvault-bnb](https://github.com/crypto-mma/glassvault-bnb)
 
 A landlord asks "do you earn at least 5,000?". The employee answers with one encrypted bit, computed from the salary

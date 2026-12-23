@@ -46,20 +46,22 @@ requirements:
   - id: demo_video
     source: official
     quote: A three-minute video pitching the project and an X thread or article introducing the project.
-    status: todo
+    status: done
     max_seconds: 180
-    value: null
+    value: https://youtu.be/nFLPFMWj63I
   - id: x_post
     source: official
     quote: A three-minute video pitching the project and an X thread or article introducing the project.
-    status: todo
+    status: done
     must_tag: ['@zama', '@BNBCHAIN']
     must_include: ['#ZamaDeveloperProgram']
-    value: null
+    value: https://x.com/ssang105/status/2135754010275742093
   - id: one_track_limit
     source: unverified
-    note: The brief says one track per project. The public pages only say to choose a partner track.
-    status: confirm_in_submission_form
+    note: >-
+      The brief says one track per project. The public pages only say to choose a partner track. The project was
+      submitted on HackQuest on 2026-12-24 (KST) with only the Zama track selected.
+    status: done
 
 network:
   chain_id: 97
